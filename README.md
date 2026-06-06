@@ -15,7 +15,11 @@ It is not a tutorial project. It runs on live financial data.
 
 ## Architecture
 
+![Architecture](docs/loan_event_listener_architecture.png)
+
 ```
+
+
 Application Layer
       │
       ▼
